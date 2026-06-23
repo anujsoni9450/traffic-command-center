@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Microsoft Office temp files (open documents)
+~$*
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# ML Models (auto-generated on first run — no need to upload)
+models/*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Large zip files
+*.zip
+*.7z
+*.rar
